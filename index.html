@@ -1,21 +1,156 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kamal Start</title>
   <style>
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 50px;
-      background-color: #f4f4f9;
-      color: #333;
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: #0b101e;
+      color: #f1f5f9;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #22d3ee;
+    }
+    input[type="search"] {
+      width: 100%;
+      max-width: 280px;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #121a2e;
+      color: #f1f5f9;
+      font-size: 14px;
+      outline: none;
+    }
+    input[type="search"]:focus {
+      border-color: #22d3ee;
+    }
+    section.category {
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: #e2e8f0;
+    }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: #22d3ee;
+      color: #06131f;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #67e8f9;
+    }
+    .hidden {
+      display: none !important;
     }
   </style>
 </head>
 <body>
-  <h1>Welcome to My Website!</h1>
-  <p>Created with GitHub.</p>
+  <div class="container">
+    <header>
+      <h1>Kamal Start</h1>
+      <input id="search" type="search" placeholder="Хизмат қидириш..." aria-label="Хизмат қидириш" />
+    </header>
+
+    <section class="category">
+      <h2>Ижтимоий тармоқлар</h2>
+      <div class="grid">
+        <a class="btn" href="https://instagram.com" target="_blank" rel="noopener noreferrer" data-name="instagram">Instagram</a>
+        <a class="btn" href="https://facebook.com" target="_blank" rel="noopener noreferrer" data-name="facebook">Facebook</a>
+        <a class="btn" href="https://youtube.com" target="_blank" rel="noopener noreferrer" data-name="youtube">YouTube</a>
+        <a class="btn" href="https://tiktok.com" target="_blank" rel="noopener noreferrer" data-name="tiktok">TikTok</a>
+        <a class="btn" href="https://x.com" target="_blank" rel="noopener noreferrer" data-name="x twitter">X (Twitter)</a>
+        <a class="btn" href="https://threads.net" target="_blank" rel="noopener noreferrer" data-name="threads">Threads</a>
+        <a class="btn" href="https://snapchat.com" target="_blank" rel="noopener noreferrer" data-name="snapchat">Snapchat</a>
+        <a class="btn" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer" data-name="whatsapp">WhatsApp</a>
+        <a class="btn" href="https://telegram.org" target="_blank" rel="noopener noreferrer" data-name="telegram">Telegram</a>
+        <a class="btn" href="https://discord.com" target="_blank" rel="noopener noreferrer" data-name="discord">Discord</a>
+        <a class="btn" href="https://reddit.com" target="_blank" rel="noopener noreferrer" data-name="reddit">Reddit</a>
+        <a class="btn" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-name="linkedin">LinkedIn</a>
+        <a class="btn" href="https://pinterest.com" target="_blank" rel="noopener noreferrer" data-name="pinterest">Pinterest</a>
+        <a class="btn" href="https://signal.org" target="_blank" rel="noopener noreferrer" data-name="signal">Signal</a>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>Мусиқа, Кино ва Стриминг</h2>
+      <div class="grid">
+        <a class="btn" href="https://spotify.com" target="_blank" rel="noopener noreferrer" data-name="spotify">Spotify</a>
+        <a class="btn" href="https://netflix.com" target="_blank" rel="noopener noreferrer" data-name="netflix">Netflix</a>
+        <a class="btn" href="https://music.apple.com" target="_blank" rel="noopener noreferrer" data-name="apple music">Apple Music</a>
+        <a class="btn" href="https://twitch.tv" target="_blank" rel="noopener noreferrer" data-name="twitch">Twitch</a>
+        <a class="btn" href="https://soundcloud.com" target="_blank" rel="noopener noreferrer" data-name="soundcloud">SoundCloud</a>
+        <a class="btn" href="https://deezer.com" target="_blank" rel="noopener noreferrer" data-name="deezer">Deezer</a>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>Харид, Такси, Саёҳат ва Тўлов</h2>
+      <div class="grid">
+        <a class="btn" href="https://amazon.com" target="_blank" rel="noopener noreferrer" data-name="amazon">Amazon</a>
+        <a class="btn" href="https://ebay.com" target="_blank" rel="noopener noreferrer" data-name="ebay">eBay</a>
+        <a class="btn" href="https://uber.com" target="_blank" rel="noopener noreferrer" data-name="uber">Uber</a>
+        <a class="btn" href="https://bolt.eu" target="_blank" rel="noopener noreferrer" data-name="bolt">Bolt</a>
+        <a class="btn" href="https://booking.com" target="_blank" rel="noopener noreferrer" data-name="booking">Booking</a>
+        <a class="btn" href="https://airbnb.com" target="_blank" rel="noopener noreferrer" data-name="airbnb">Airbnb</a>
+        <a class="btn" href="https://paypal.com" target="_blank" rel="noopener noreferrer" data-name="paypal">PayPal</a>
+        <a class="btn" href="https://wise.com" target="_blank" rel="noopener noreferrer" data-name="wise">Wise</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const input = document.getElementById('search');
+    const buttons = document.querySelectorAll('.btn');
+    const sections = document.querySelectorAll('section.category');
+
+    input.addEventListener('input', function () {
+      const q = this.value.trim().toLowerCase();
+      buttons.forEach(function (btn) {
+        const match = !q || btn.dataset.name.includes(q);
+        btn.classList.toggle('hidden', !match);
+      });
+      sections.forEach(function (sec) {
+        const visibleCount = sec.querySelectorAll('.btn:not(.hidden)').length;
+        sec.classList.toggle('hidden', visibleCount === 0);
+      });
+    });
+  </script>
 </body>
 </html>
